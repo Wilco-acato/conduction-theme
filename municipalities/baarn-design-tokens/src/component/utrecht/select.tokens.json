@@ -7,7 +7,7 @@
       },
       "border-block-end-width": {},
       "border-bottom-width": {},
-      "border-color": { "value": "{baarn.color.blue.27}" },
+      "border-color": { "value": "{baarn.color.grey.48}" },
       "border-radius": { "value": "{baarn.size.3xs}" },
       "border-width": { "value": "{baarn.size.3xs}" },
       "color": {},
